@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Тестирую git ");
+﻿Console.WriteLine("Поменяная фраза ");
